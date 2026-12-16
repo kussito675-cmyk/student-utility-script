@@ -52,3 +52,15 @@ const searchByName = (students, query) => {
 };
 
 console.log(searchByName(students, "sam"));
+
+const getSummary = (students) => {
+  const scores = students.map((student) => student.score);
+  return {
+    total: students.length,
+    average: averageScore(students),
+    highest: Math.max(...scores),
+    lowest: Math.min(...scores)
+  };
+};
+
+console.log(getSummary(students));
