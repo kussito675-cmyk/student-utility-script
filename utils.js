@@ -43,3 +43,12 @@ const averageScore = (students) => {
 };
 
 console.log(averageScore(students));
+
+const searchByName = (students, query) => {
+  const normalizedQuery = query.toLowerCase();
+  return students.filter((student) =>
+    student.name.toLowerCase().includes(normalizedQuery)
+  );
+};
+
+console.log(searchByName(students, "sam"));
