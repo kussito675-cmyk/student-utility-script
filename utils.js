@@ -25,3 +25,9 @@ const calculateGrade = (score)=> {
 
 console.log(calculateGrade(85));    // Output: B
 
+// filter students based on a minimum score
+const filterStudents = (students, minScore) => {
+  return students.filter((student) => student.score >= minScore);
+};
+
+console.log(filterStudents(students, 80)); 
