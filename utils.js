@@ -31,3 +31,15 @@ const filterStudents = (students, minScore) => {
 };
 
 console.log(filterStudents(students, 80)); 
+
+const averageScore = (students) => {
+  if (students.length === 0) {
+    return 0;
+  }
+  const scores = students.map((student) => student.score);
+  const total = scores.reduce((sum, score) => sum + score, 0);
+  const avg = total / students.length;
+  return Number(avg.toFixed(2));
+};
+
+console.log(averageScore(students));
